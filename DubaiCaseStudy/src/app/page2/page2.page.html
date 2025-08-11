@@ -1,0 +1,46 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+      <ion-title>Welcome to Dubai</ion-title>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+<ion-content>
+  
+ <ion-card style="height: 60vh;" (click)="handleCardClick()">
+    <img alt="Silhouette of mountains" src="../../assets/icon/Burj Khalifa.jpg" />
+    <ion-card-content>
+      <p>The Burj Khalifa is the tallest building in the world, standing at a height of 828 meters. Located in Dubai, it offers breathtaking views from its observation decks, luxurious amenities, and is a symbol of modern architecture and engineering.</p>
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <ion-grid class="ion-padding">
+      <ion-row>
+        <ion-col (click)="handleCardClick1()">
+          <ion-img src="../../assets/icon/City of Gold.jpg" style="height: 100px; width: 100%;"></ion-img>
+        </ion-col>
+        <ion-col (click)="handleCardClick2()">
+          <ion-img src="../../assets/icon/Dubai mall labas.webp" style="height: 100px;"></ion-img>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-card>
+  <ion-card class="tour-card" (click)="toggleAnimation()" >
+    <img src="../../assets/icon/2.webp" alt="Dubai Tour Image" class="tour-image" [@imageAnimation]="imageState" />
+    <ion-card-header>
+      <ion-card-title>
+        Discover Dubai Tour
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      Explore the magic of Dubai with our exclusive tour package. Book now for an unforgettable experience!
+    </ion-card-content>
+  </ion-card>
+  <ion-card style="padding: 40px;"></ion-card>
+</ion-content>
+
+
+  
+  
+  

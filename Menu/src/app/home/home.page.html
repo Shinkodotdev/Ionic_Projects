@@ -1,0 +1,193 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="ion-text-wrap">MENU
+      <ion-button fill="clear" class="cart" size="large">
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">MENU
+        <ion-button>
+          <ion-icon name="cart-outline"></ion-icon>
+        </ion-button>
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Appetizer -->
+  <ion-card class="ion-padding">
+    <ion-card-title>
+      Appetizer
+    </ion-card-title>
+    <ion-button (click)="seeMore1()" class="see" fill="clear" size="small">See more</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/Cabiao Oysters.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Cabiao Oysters</h2>
+            <p>half dozen, mignonette, and cocktail sauce</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite()" aria-label="Favorite" [class.favorite]="isFavorite">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Cabiao Oysters')" class="add-to-cart" [class.in-cart]="cartItems.includes('Cabiao Oysters')" fill="outline" size="large">
+          {{ cartItems.includes('Cabiao Oysters') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+        <hr>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Salads -->
+  <ion-card class="ion-padding">
+    <ion-card-title>
+      Salads
+    </ion-card-title>
+    <ion-button (click)="seeMore2()" class="see" fill="clear" size="small">See more</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/Traditional Caesar Salad.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Traditional Caesar Salad</h2>
+            <p>white anchovy, brioche</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite11()" aria-label="Favorite" [class.favorite]="isFavorite11">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Caesar Salad')" class="add-to-cart" [class.in-cart]="cartItems.includes('Caesar Salad')" fill="outline" size="large">
+          {{ cartItems.includes('Caesar Salad') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+        <hr>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Prime Dry Aged Steaks  -->
+  <ion-card class="ion-padding">
+    <ion-card-title class="custom-title">
+      Prime Dry Aged Steaks 
+    </ion-card-title>
+    <ion-button (click)="seeMore3()" class="see" fill="clear" size="small">See more</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/New York Strip.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>New York Strip</h2>
+            <p>14oz</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite16()" aria-label="Favorite" [class.favorite]="isFavorite16">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('New York Strip')" class="add-to-cart" [class.in-cart]="cartItems.includes('New York Strip')" fill="outline" size="large">
+          {{ cartItems.includes('New York Strip') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+        <hr>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+<!-- Classic Cuts  -->
+    <ion-card class="ion-padding">
+      <ion-card-title class="custom-title">
+        Classic Cuts 
+      </ion-card-title>
+      <ion-button (click)="seeMore4()" class="see" fill="clear" size="small">See more</ion-button>
+      <ion-card-content>
+        <ion-list lines="inset">
+          <ion-item>
+            <ion-img src="../../assets/icon/Veal Chop.jpg"></ion-img>
+          </ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2>Veal Chop</h2>
+            </ion-label>
+            <ion-button (click)="toggleFavorite19()" aria-label="Favorite" [class.favorite]="isFavorite19">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Veal Chop')" class="add-to-cart" [class.in-cart]="cartItems.includes('Veal Chop')" fill="outline" size="large">
+            {{ cartItems.includes('Veal Chop') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+          <hr>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+<!-- Steak Add Ons Sauces  -->
+    <ion-card class="ion-padding">
+      <ion-card-title class="custom-title">
+        Steak Add Ons Sauces 
+      </ion-card-title>
+      <ion-button (click)="seeMore5()" class="see" fill="clear" size="small">See more</ion-button>
+      <ion-card-content>
+        <ion-list lines="inset">
+          <ion-item>
+            <ion-img src="../../assets/icon/Maine Lobster Tail Hollandaise.jpg"></ion-img>
+          </ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2>Maine Lobster Tail Hollandaise</h2>
+            </ion-label>
+            <ion-button (click)="toggleFavorite24()" aria-label="Favorite" [class.favorite]="isFavorite24">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Maine Lobster Tail Hollandaise')" class="add-to-cart" [class.in-cart]="cartItems.includes('Maine Lobster Tail Hollandaise')" fill="outline" size="large">
+            {{ cartItems.includes('Maine Lobster Tail Hollandaise') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+          <hr>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+<!-- Side Dishes  -->
+    <ion-card class="ion-padding">
+      <ion-card-title class="custom-title">
+        Side Dishes  
+      </ion-card-title>
+      <ion-button (click)="seeMore6()" class="see" fill="clear" size="small">See more</ion-button>
+      <ion-card-content>
+        <ion-list lines="inset">
+          <ion-item>
+            <ion-img src="../../assets/icon/Roasted Brussels Sprouts.jpg"></ion-img>
+          </ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2>Roasted Brussels Sprouts</h2>
+              <p>neuski bacon, bourbon - maple glaze</p>
+            </ion-label>
+            <ion-button (click)="toggleFavorite28()" aria-label="Favorite" [class.favorite]="isFavorite28">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Roasted Brussels Sprouts')" class="add-to-cart" [class.in-cart]="cartItems.includes('Roasted Brussels Sprouts')" fill="outline" size="large">
+            {{ cartItems.includes('Roasted Brussels Sprouts') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+          <hr>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+</ion-content>

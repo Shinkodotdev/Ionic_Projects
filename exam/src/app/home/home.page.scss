@@ -1,0 +1,64 @@
+#container {
+  text-align: center;
+  background-color: #40e0d0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+h3{
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #ff8c00; /* fix for not webkit browsers */
+  background: linear-gradient(to right, #404746, #ff8c00, #ff0080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+ion-card,ion-radio,ion-item,ion-list{
+  background-color: #40e0d0;
+  
+}
+ion-item{
+  color: black;
+  padding: 14px;
+ font-size: 20px;
+}
+ion-radio {
+  --border-radius: 4px;
+  --inner-border-radius: 4px;
+
+  --color: #ddd;
+  --color-checked: #6815ec;
+}
+
+ion-radio.ios::part(container) {
+  width: 20px;
+  height: 20px;
+
+  border: 2px solid #ddd;
+  border-radius: 4px;
+}
+
+.radio-checked.ios::part(container) {
+  border-color: #6815ec;
+}

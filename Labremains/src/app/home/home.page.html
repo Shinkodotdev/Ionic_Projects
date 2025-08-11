@@ -1,0 +1,109 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Iglesia laboratory
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Iglesia laboratory</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="card-container">
+    <div *ngFor="let item of items" class="cardimage">
+      <ion-card class="cardimg">
+        <ion-card-content class="ion-text-center">
+          <ion-img [src]="item.imageUrl"></ion-img>
+          <p class="label-text" (click)="goToWebsite(item.url)">{{ item.label }}</p>
+        </ion-card-content>
+      </ion-card>
+    </div>
+  </div>
+  
+  
+
+  <h2 style="text-align: center;">First Year</h2>
+  <h4>1st Semester</h4>
+  <ion-grid class="table">
+    <!-- Header Row -->
+    <ion-row class="header-row">
+      <ion-col class="header-col">Subject Code</ion-col>
+      <ion-col class="header-col desc">Description</ion-col>
+      <ion-col class="header-col unitscol">Units</ion-col>
+    </ion-row>
+  
+    <!-- Data Rows -->
+    <ion-row *ngFor="let item of tableData" class="data-row">
+      <ion-col class="data-col">{{ item.subjectCode }}</ion-col>
+      <ion-col class="data-col descr">{{ item.description }}</ion-col>
+      <ion-col class="data-col units" >{{ item.units }}</ion-col>
+    </ion-row>
+    <hr>
+  </ion-grid>
+  <div class="separator"></div>
+
+  <h4>2nd Semester</h4>
+  <ion-grid class="table">
+    <!-- Header Row -->
+    <ion-row class="header-row">
+      <ion-col class="header-col">Subject Code</ion-col>
+      <ion-col class="header-col desc">Description</ion-col>
+      <ion-col class="header-col unitscol">Units</ion-col>
+    </ion-row>
+  
+    <!-- Data Rows -->
+    <ion-row *ngFor="let item of tableData1" class="data-row">
+      <ion-col class="data-col">{{ item.subjectCode}}</ion-col>
+      <ion-col class="data-col descr">{{ item.description}}</ion-col>
+      <ion-col class="data-col units" >{{ item.units}}</ion-col>
+    </ion-row>
+    <hr>
+  </ion-grid>
+
+  <div class="separator1"></div>
+
+  <h2 style="text-align: center;">Second Year</h2>
+  <h4>1st Semester</h4>
+
+  <ion-grid class="table">
+    <!-- Header Row -->
+    <ion-row class="header-row">
+      <ion-col class="header-col">Subject Code</ion-col>
+      <ion-col class="header-col desc">Description</ion-col>
+      <ion-col class="header-col unitscol">Units</ion-col>
+    </ion-row>
+  
+    <!-- Data Rows -->
+    <ion-row *ngFor="let item of tableData2" class="data-row">
+      <ion-col class="data-col">{{ item.subjectCode }}</ion-col>
+      <ion-col class="data-col descr">{{ item.description}}</ion-col>
+      <ion-col class="data-col units" >{{ item.units }}</ion-col>
+    </ion-row>
+    <hr>
+  </ion-grid>
+  <div class="separator2"></div>
+
+  <h4>2nd Semester</h4>
+
+  <ion-grid class="table">
+    <!-- Header Row -->
+    <ion-row class="header-row">
+      <ion-col class="header-col">Subject Code</ion-col>
+      <ion-col class="header-col desc">Description</ion-col>
+      <ion-col class="header-col unitscol">Units</ion-col>
+    </ion-row>
+  
+    <!-- Data Rows -->
+    <ion-row *ngFor="let item of tableData3" class="data-row">
+      <ion-col class="data-col">{{ item.subjectCode }}</ion-col>
+      <ion-col class="data-col descr">{{ item.description}}</ion-col>
+      <ion-col class="data-col units" >{{ item.units }}</ion-col>
+    </ion-row>
+    <hr>
+  </ion-grid>
+  <div class="separator3"></div>
+</ion-content>

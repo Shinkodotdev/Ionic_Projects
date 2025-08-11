@@ -1,0 +1,33 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mainpage"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-buttons slot="start">
+        <ion-back-button defaultHref="/mainpage"></ion-back-button>
+      </ion-buttons>
+
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">
+    <ion-card>
+      <ion-img src="../../assets/logo.png"></ion-img>
+      <ion-card-header>
+        <ion-card-title>Welcome to VoyageVista!</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <p>Embark on a journey with us to discover breathtaking destinations and create unforgettable memories.</p>
+        <p>At VoyageVista Travel Co, we curate experiences tailored just for you.</p>
+      </ion-card-content>
+    </ion-card>
+  
+    <div class="ion-margin-top">
+      <ion-button expand="block" color="primary" (click)="openContactModal()">Contact Us</ion-button>
+    </div>
+  </ion-content>

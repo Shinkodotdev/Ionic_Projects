@@ -1,0 +1,21 @@
+<ion-header>
+  <ion-toolbar>
+     <ion-title>My App</ion-title>
+  </ion-toolbar>
+ </ion-header>
+ 
+ <ion-content fullscreen id="main-content" (ionScroll)="onScroll($event)">
+  <div class="parallax-container">
+     <div class="parallax-layer layer1" [style.backgroundImage]="'url(assets/icon/burj.jpg)'"></div>
+     <!-- Replace 'assets/icon/burj.jpg' with your image path -->
+  </div>
+ 
+  <ion-card >
+     <ion-card-header>
+       <ion-card-title>Card {{i+1}}</ion-card-title>
+     </ion-card-header>
+     <ion-card-content>
+       This is the content of card {{i+1}}
+     </ion-card-content>
+  </ion-card>
+ </ion-content>

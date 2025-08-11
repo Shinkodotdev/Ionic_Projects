@@ -1,0 +1,7 @@
+{
+  "name": "aeronautics",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

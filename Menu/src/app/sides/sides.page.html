@@ -1,0 +1,154 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="ion-text-wrap">
+      Side Dishes
+      <ion-button fill="clear" class="cart" size="large">
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Side Dishes</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <!--1-->
+  <ion-card class="ion-padding">
+    <ion-card-title class="custom-title">
+      Side Dishes
+    </ion-card-title>
+    <ion-button (click)="seeMore6()" class="see" fill="clear" size="small">See less</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/Roasted Brussels Sprouts.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Roasted Brussels Sprouts</h2>
+            <p>neuski bacon, bourbon - maple glaze</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite28()" aria-label="Favorite" [class.favorite]="isFavorite28">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Roasted Brussels Sprouts')" class="add-to-cart" [class.in-cart]="cartItems.includes('Roasted Brussels Sprouts')" fill="outline" size="large">
+          {{ cartItems.includes('Roasted Brussels Sprouts') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+        <hr>
+<!--2-->    
+        <ion-item class="custom-item"><ion-img src="../../assets/icon/Roasted Heirloom Carrots.webp"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Roasted Heirloom Carrots</h2>
+            <p>brown butter - dijon vinaigrette, toasted pine nuts</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite29()" aria-label="Favorite" [class.favorite]="isFavorite29">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Roasted Heirloom Carrots')" class="add-to-cart" [class.in-cart]="cartItems.includes('Roasted Heirloom Carrots')" fill="outline" size="large">
+          {{ cartItems.includes('Roasted Heirloom Carrots') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--3-->    
+        <ion-item class="custom-item"><ion-img src="../../assets/icon/Asparagus.jpg" style="width: 100%;"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Asparagus</h2>
+            <p> hollandaise</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite30()" aria-label="Favorite" [class.favorite]="isFavorite30">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Asparagus')" class="add-to-cart" [class.in-cart]="cartItems.includes('Asparagus')" fill="outline" size="large">
+          {{ cartItems.includes('Asparagus') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--4-->    
+    <ion-item class="custom-item"><ion-img src="../../assets/icon/Creamed Spinach.jfif" style="width: 100%;"></ion-img></ion-item>
+    <ion-item class="custom-list-item">
+      <ion-label class="ion-text-wrap">
+        <h2>Creamed Spinach</h2>
+      </ion-label>
+      <ion-button (click)="toggleFavorite31()" aria-label="Favorite" [class.favorite]="isFavorite31">
+        <ion-icon name="heart" aria-hidden="true"></ion-icon>
+      </ion-button>
+    </ion-item>
+    <ion-button (click)="addToCart('Creamed Spinach')" class="add-to-cart" [class.in-cart]="cartItems.includes('Creamed Spinach')" fill="outline" size="large">
+      {{ cartItems.includes('Creamed Spinach') ? 'Remove from Cart' : 'Add this to Cart' }}
+      <ion-icon slot="end" name="cart-outline"></ion-icon>
+    </ion-button>
+<hr>
+<!--5-->    
+<ion-item class="custom-item"><ion-img src="../../assets/icon/Field Mushrooms.jpg" style="width: 100%;"></ion-img></ion-item>
+<ion-item class="custom-list-item">
+  <ion-label class="ion-text-wrap">
+    <h2>Field Mushrooms </h2>
+  </ion-label>
+  <ion-button (click)="toggleFavorite31()" aria-label="Favorite" [class.favorite]="isFavorite31">
+    <ion-icon name="heart" aria-hidden="true"></ion-icon>
+  </ion-button>
+</ion-item>
+<ion-button (click)="addToCart('Field Mushrooms')" class="add-to-cart" [class.in-cart]="cartItems.includes('Field Mushrooms')" fill="outline" size="large">
+  {{ cartItems.includes('Field Mushrooms') ? 'Remove from Cart' : 'Add this to Cart' }}
+  <ion-icon slot="end" name="cart-outline"></ion-icon>
+</ion-button>
+<hr>
+<!--6-->    
+<ion-item class="custom-item"><ion-img src="../../assets/icon/Potato Purée.jpg" style="width: 100%;"></ion-img></ion-item>
+<ion-item class="custom-list-item">
+  <ion-label class="ion-text-wrap">
+    <h2>Potato Purée</h2>
+  </ion-label>
+  <ion-button (click)="toggleFavorite31()" aria-label="Favorite" [class.favorite]="isFavorite31">
+    <ion-icon name="heart" aria-hidden="true"></ion-icon>
+  </ion-button>
+</ion-item>
+<ion-button (click)="addToCart('Potato Purée')" class="add-to-cart" [class.in-cart]="cartItems.includes('Potato Purée')" fill="outline" size="large">
+  {{ cartItems.includes('Potato Purée') ? 'Remove from Cart' : 'Add this to Cart' }}
+  <ion-icon slot="end" name="cart-outline"></ion-icon>
+</ion-button>
+<hr>
+<!--7-->    
+<ion-item class="custom-item"><ion-img src="../../assets/icon/Au Gratin Potatoes.jpg" style="width: 100%;"></ion-img></ion-item>
+<ion-item class="custom-list-item">
+  <ion-label class="ion-text-wrap">
+    <h2>Au Gratin Potatoes</h2>
+  </ion-label>
+  <ion-button (click)="toggleFavorite31()" aria-label="Favorite" [class.favorite]="isFavorite31">
+    <ion-icon name="heart" aria-hidden="true"></ion-icon>
+  </ion-button>
+</ion-item>
+<ion-button (click)="addToCart('Au Gratin Potatoes')" class="add-to-cart" [class.in-cart]="cartItems.includes('Au Gratin Potatoes')" fill="outline" size="large">
+  {{ cartItems.includes('Au Gratin Potatoes') ? 'Remove from Cart' : 'Add this to Cart' }}
+  <ion-icon slot="end" name="cart-outline"></ion-icon>
+</ion-button>
+<hr>
+<!--8-->    
+<ion-item class="custom-item"><ion-img src="../../assets/icon/Lobster Burger & Cheese.jpg" style="width: 100%;"></ion-img></ion-item>
+<ion-item class="custom-list-item">
+  <ion-label class="ion-text-wrap">
+    <h2>Lobster Burger & Cheese</h2>
+    <p>smoked gouda cheese sauce</p>
+  </ion-label>
+  <ion-button (click)="toggleFavorite31()" aria-label="Favorite" [class.favorite]="isFavorite31">
+    <ion-icon name="heart" aria-hidden="true"></ion-icon>
+  </ion-button>
+</ion-item>
+<ion-button (click)="addToCart('Lobster Burger & Cheese')" class="add-to-cart" [class.in-cart]="cartItems.includes('Lobster Burger & Cheese')" fill="outline" size="large">
+  {{ cartItems.includes('Lobster Burger & Cheese') ? 'Remove from Cart' : 'Add this to Cart' }}
+  <ion-icon slot="end" name="cart-outline"></ion-icon>
+</ion-button>
+<hr>
+</ion-list>
+</ion-card-content>
+</ion-card>
+</ion-content>

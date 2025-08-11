@@ -1,0 +1,28 @@
+
+.color-list {
+    max-width: 300px; /* Adjust the max width of the list */
+    margin: auto; /* Center the list horizontally */
+    background-color: #f4f4f4; /* Set a background color */
+    border-radius: 10px; /* Add border radius for rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .color-list-header {
+    font-weight: bold;
+    font-size: 18px; /* Adjust font size as needed */
+  }
+  
+  .color-item {
+    --inner-padding-start: 16px; /* Adjust padding as needed */
+  }
+  
+  .color-avatar ion-icon {
+    font-size: 24px; /* Adjust font size as needed */
+    margin-right: 8px; /* Adjust margin as needed */
+  }
+  
+  .color-label {
+    font-size: 16px; /* Adjust font size as needed */
+    margin-top: 4px; /* Adjust margin as needed */
+  }
+  

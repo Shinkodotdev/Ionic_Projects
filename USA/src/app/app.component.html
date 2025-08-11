@@ -1,0 +1,55 @@
+<ion-app>
+  <!-- Menu content -->
+  <ion-menu side="start" contentId="main-content">
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title >Menu</ion-title>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content>
+      <!-- Add your menu items here -->
+      <ion-list>
+        <ion-item>
+          <ion-icon name="book-outline"></ion-icon>
+          <ion-label (click)="Mission()" >Mission</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon name="glasses-outline"></ion-icon>
+          <ion-label (click)="Vission()">Vission</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon name="alert-circle"></ion-icon>
+          <ion-label (click)="About()">About</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon name="exit-outline"></ion-icon>
+          <ion-label (click)="Exit()">Exit</ion-label>
+        </ion-item>
+        <!-- Add more menu items as needed -->
+      </ion-list>
+    </ion-content>
+  </ion-menu>
+
+  
+  <!-- Main content -->
+  <ion-router-outlet id="main-content" main></ion-router-outlet>
+
+  <!--Tabs-->
+  <ion-tabs side="bottom" contentId="main-content">
+    <ion-tab-bar slot="bottom">               
+      <ion-tab-button tab="mainhome">
+        <ion-icon name="home"></ion-icon>
+        <ion-label (click)="mainhome()">Home</ion-label>
+      </ion-tab-button>
+      <ion-tab-button tab="Bookflight">
+        <ion-icon name="airplane"></ion-icon>
+        <ion-label (click)="Bookflight()">Book Flight</ion-label>
+      </ion-tab-button>
+      <ion-tab-button tab="Tour">
+        <ion-icon name="earth-outline"></ion-icon>
+        <ion-label (click)="Tour()">Tour</ion-label>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </ion-tabs>
+</ion-app>
+

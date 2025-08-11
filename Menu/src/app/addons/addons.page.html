@@ -1,0 +1,91 @@
+  <ion-header [translucent]="true">
+    <ion-toolbar>
+      <ion-title class="ion-text-wrap">
+        Steak Add Ons Sauces 
+        <ion-button fill="clear" class="cart" size="large">
+          <ion-icon name="cart-outline"></ion-icon>
+        </ion-button>
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content [fullscreen]="true">
+    <ion-header collapse="condense">
+      <ion-toolbar>
+        <ion-title size="large">Steak Add Ons Sauces</ion-title>
+      </ion-toolbar>
+    </ion-header>
+    <!--1-->
+    <ion-card class="ion-padding">
+      <ion-card-title class="custom-title">
+        Steak Add Ons Sauces
+      </ion-card-title>
+      <ion-button (click)="seeMore4()" class="see" fill="clear" size="small">See less</ion-button>
+      <ion-card-content>
+        <ion-list lines="inset">
+          <ion-item>
+            <ion-img src="../../assets/icon/Maine Lobster Tail Hollandaise.jpg"></ion-img>
+          </ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2>Maine Lobster Tail Hollandaise </h2>
+            </ion-label>
+            <ion-button (click)="toggleFavorite24()" aria-label="Favorite" [class.favorite]="isFavorite24">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Maine Lobster Tail Hollandaise')" class="add-to-cart" [class.in-cart]="cartItems.includes('Maine Lobster Tail Hollandaise')" fill="outline" size="large">
+            {{ cartItems.includes('Maine Lobster Tail Hollandaise') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+          <hr>
+  <!--2-->    
+          <ion-item class="custom-item"><ion-img src="../../assets/icon/Lump Crab Oscar Red Wine Sauce.jpg"></ion-img></ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2>Lump Crab Oscar Red Wine Sauce 
+              </h2>
+            </ion-label>
+            <ion-button (click)="toggleFavorite25()" aria-label="Favorite" [class.favorite]="isFavorite25">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Lump Crab Oscar Red Wine Sauce')" class="add-to-cart" [class.in-cart]="cartItems.includes('Lump Crab Oscar Red Wine Sauce')" fill="outline" size="large">
+            {{ cartItems.includes('Lump Crab Oscar Red Wine Sauce') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+      <hr>
+  <!--3-->    
+          <ion-item class="custom-item"><ion-img src="../../assets/icon/Mint Jus.webp" style="width: 100%;"></ion-img></ion-item>
+          <ion-item class="custom-list-item">
+            <ion-label class="ion-text-wrap">
+              <h2> Mint Jus</h2>
+            </ion-label>
+            <ion-button (click)="toggleFavorite26()" aria-label="Favorite" [class.favorite]="isFavorite26">
+              <ion-icon name="heart" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-item>
+          <ion-button (click)="addToCart('Mint Jus')" class="add-to-cart" [class.in-cart]="cartItems.includes('Mint Jus')" fill="outline" size="large">
+            {{ cartItems.includes('Mint Jus') ? 'Remove from Cart' : 'Add this to Cart' }}
+            <ion-icon slot="end" name="cart-outline"></ion-icon>
+          </ion-button>
+      <hr>
+  <!--3-->    
+      <ion-item class="custom-item"><ion-img src="../../assets/icon/Chimichurri.jfif" style="width: 100%;"></ion-img></ion-item>
+      <ion-item class="custom-list-item">
+        <ion-label class="ion-text-wrap">
+          <h2>Chimichurri</h2>
+        </ion-label>
+        <ion-button (click)="toggleFavorite27()" aria-label="Favorite" [class.favorite]="isFavorite27">
+          <ion-icon name="heart" aria-hidden="true"></ion-icon>
+        </ion-button>
+      </ion-item>
+      <ion-button (click)="addToCart('Chimichurri')" class="add-to-cart" [class.in-cart]="cartItems.includes('Chimichurri')" fill="outline" size="large">
+        {{ cartItems.includes('Chimichurri') ? 'Remove from Cart' : 'Add this to Cart' }}
+        <ion-icon slot="end" name="cart-outline"></ion-icon>
+      </ion-button>
+  <hr>
+  </ion-list>
+  </ion-card-content>
+  </ion-card>
+</ion-content>

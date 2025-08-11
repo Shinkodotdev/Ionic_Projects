@@ -1,0 +1,7 @@
+{
+  "name": "Footer",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

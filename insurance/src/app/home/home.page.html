@@ -1,0 +1,130 @@
+<ion-content [fullscreen]="true">
+  <ion-card class="background-card">
+    <ion-img src="./assets/home-image/National insurance.png" alt="National Insurance Emergency Loan"></ion-img>
+    <ion-card-content class="custom-card-content">
+      Welcome to National Insurance Emergency Loan,
+      In times of unexpected financial challenges,
+      having a safety net is crucial.
+      The National Insurance Emergency Loan is a financial lifeline
+      designed to provide immediate relief to individuals facing unforeseen circumstances.
+      Whether it's a medical emergency,
+      a sudden repair,
+      or any unexpected expense,
+      this loan program is here to support you.
+      National Insurance Emergency Loan is more than just a financial service.
+      It's a promise of security when you need it most.
+      In this introduction,
+      we will explore the key features and benefits of this invaluable resource,
+      empowering you to navigate the uncertainties of life with confidence and peace of mind.
+    </ion-card-content>
+    <ion-card-title class="input-card-title">TO BE FILLED OUT BY THE APPLICANT</ion-card-title>
+     
+
+  <ion-item class="custom-item">
+    <ion-label position="floating" class="custom-label">Applicant Complete Name </ion-label>
+    <ion-input  [(ngModel)]="name" class="custom-input" type="text" placeholder="Ex. Mark Joseph O. Iglesia"></ion-input>
+  </ion-item>
+  
+  <ion-item class="custom-item">
+    <ion-label [(ngModel)]="Birthday" position="floating" class="custom-label">Birthday</ion-label>
+    <ion-input class="custom-input" type="date"></ion-input>
+  </ion-item>
+  
+  <ion-item class="custom-item">
+    <ion-label position="floating" class="custom-label">Surname</ion-label>
+    <ion-input [(ngModel)]="surname" class="custom-input" type="text" placeholder="Ex. Iglesia"></ion-input>
+  </ion-item>
+  
+  <ion-item class="custom-item">
+    <ion-label position="floating" class="custom-label">First Name</ion-label>
+    <ion-input [(ngModel)]="firstname" class="custom-input" type="text" placeholder="Ex. Mark Joseph"></ion-input>
+  </ion-item>
+  
+  <ion-item class="custom-item">
+    <ion-label position="floating" class="custom-label">Middle Name</ion-label>
+    <ion-input [(ngModel)]="middleinitial" class="custom-input" type="text" placeholder="Ex. Ognilla"></ion-input>
+  </ion-item>
+</ion-card>
+
+
+<ion-card class="insu-card">
+<!-- National Insurance ID No. -->
+<ion-card-title class="input-card-title">NATIONAL INSURANCE ID No.</ion-card-title>
+<ion-item class="custom-item-cardtype">
+  <ion-label position="floating" class="custom-label" labelPlacement="start">Bank Account No.</ion-label>
+  <ion-select [(ngModel)]="selectedOption" class="custom-select" labelPlacement="start" placeholder="Select a Card Type">
+    <ion-select-option value="option1">BNo. E-Card</ion-select-option>
+    <ion-select-option value="option2">MID Card No. E-Card</ion-select-option>
+    <ion-select-option value="option3">MID Bank Account No.</ion-select-option>
+  </ion-select>
+  <ion-input [(ngModel)]="bank" class="custom-input" type="text" placeholder="Ex. 05114822s76sdA"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Street</ion-label>
+  <ion-input [(ngModel)]="street" class="custom-input" type="text" placeholder="Ex. Purok 2"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Brgy</ion-label>
+  <ion-input [(ngModel)]="brgy" class="custom-input" type="text" placeholder="Ex. Baloc"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">District/City </ion-label>
+  <ion-input [(ngModel)]="city" class="custom-input" type="text" placeholder="Ex. Santo Domingo"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Postal Office No. </ion-label>
+  <ion-input [(ngModel)]="postal" class="custom-input" type="text" placeholder="Ex. 3133"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item-cardtype">
+  <ion-label position="floating" class="custom-label" labelPlacement="start">Cellphone No.</ion-label>
+  <ion-select [(ngModel)]="selectedOption" class="custom-select" labelPlacement="start" placeholder="Select Country Code" >
+  <ion-select-option value="option1">+1 (United States)</ion-select-option>
+  <ion-select-option value="option2">+44 (United Kingdom)</ion-select-option>
+  <ion-select-option value="option3">+63 (Philippines)</ion-select-option>
+</ion-select>
+  <ion-input [(ngModel)]="Cellphone" class="custom-input" type="tel" pattern="[0-9]*" inputmode="numeric" maxlength="10" placeholder="Ex. 9270529068"></ion-input>
+</ion-item>
+
+
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Email Address</ion-label>
+  <ion-input [(ngModel)]="email" class="custom-input" type="text" pattern="[@]*" placeholder="Ex. markiglesia15@gmail.com"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Present Office Address</ion-label>
+  <ion-input [(ngModel)]="office" class="custom-input" type="text" placeholder="Ex. Purok 2 Baloc Santo Domingo N.E"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Versatile No.</ion-label>
+  <ion-input [(ngModel)]="versatile" class="custom-input" type="text" placeholder="Ex. 123213"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Last Name</ion-label>
+  <ion-input [(ngModel)]="lastname" class="custom-input" type="text" placeholder="Ex. Iglesia"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">First Name</ion-label>
+  <ion-input [(ngModel)]="fname" class="custom-input" type="text" placeholder="Ex. Mark joseph"></ion-input>
+</ion-item>
+
+<ion-item class="custom-item">
+  <ion-label position="floating" class="custom-label">Middle Name</ion-label>
+  <ion-input [(ngModel)]="middlename" class="custom-input" type="text" placeholder="Ex. Ognilla"></ion-input>
+</ion-item>
+
+    <ion-checkbox>I agree to the terms and conditions</ion-checkbox>
+    <ion-button (click)="submitForm()" id="open-loading">Submit</ion-button>
+    <ion-loading trigger="open-loading" message="Submitting" duration="3000"></ion-loading>
+  </ion-card>
+</ion-content>
+

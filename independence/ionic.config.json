@@ -1,0 +1,7 @@
+{
+  "name": "independence",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

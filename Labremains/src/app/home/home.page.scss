@@ -1,0 +1,89 @@
+.label-text {
+  text-align: center;
+  margin-top: 8px; /* Adjust as needed for spacing */
+  font-size: 16px; /* Adjust the font size as needed */
+}
+.card-container {
+  display: flex;
+  justify-content: space-between; /* Adjust as needed */
+  align-items: flex-start; /* Adjust as needed */
+  padding: 10px;
+  margin-bottom: 60px;
+}
+.cardimg{
+  height: 250px;
+  width: 150px;
+}
+
+.table{
+  max-width: 400px; /* Set the maximum width of the grid */
+  margin: auto;
+}
+ion-row {
+  border-bottom: 1px solid #ccc; /* Add a bottom border to each row */
+}
+
+ion-col {
+  padding: 10px; /* Add some padding to the columns */
+}
+
+.header-row {
+  font-weight: bold; /* Make the header row text bold */
+}
+
+.header-col {
+  border-bottom: 2px solid #000; /* Add a thicker bottom border to header columns */
+}
+
+.data-row:last-child {
+  border-bottom: none; /* Remove the bottom border from the last data row */
+}
+/* YourComponent.scss */
+
+.header-row {
+  border-bottom: 1px solid #ccc;
+}
+
+ion-col {
+  padding: 10px;
+  border-right: 1px solid #ccc; /* Add a right border to each column */
+}
+
+.header-col:last-child,
+.data-col:last-child {
+  border-right: none; /* Remove the right border from the last column */
+}
+
+.header-row {
+  font-weight: bold;
+}
+
+.header-col {
+  border-bottom: 2px solid #000;
+}
+
+.data-row:last-child {
+  border-bottom: none;
+}
+.units, .unitscol{
+  text-align: center;
+}
+h2{
+  text-transform: uppercase;
+  font-family: 'Courier New', Courier, monospace;
+}
+h4{
+  margin: 10px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.descr{
+  max-height: 220px; 
+  overflow-y: auto; 
+
+}
+.separator, .separator1, .separator2{
+  padding: 40px;
+}
+.separator3{
+  padding: 100px;
+}

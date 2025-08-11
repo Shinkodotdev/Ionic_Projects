@@ -1,0 +1,7 @@
+{
+  "name": "historyarmy",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

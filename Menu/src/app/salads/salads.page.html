@@ -1,0 +1,109 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="ion-text-wrap">
+      Salads
+      <ion-button fill="clear" class="cart" size="large">
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Salads</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <!--1-->
+  <ion-card class="ion-padding">
+    <ion-card-title>
+      Salads
+    </ion-card-title>
+    <ion-button (click)="seeMore3()" class="see" fill="clear" size="small">See less</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/Traditional Caesar Salad.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Traditional Caesar Salad</h2>
+            <p>white anchovy, brioche</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite11()" aria-label="Favorite" [class.favorite]="isFavorite11">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Caesar Salad')" class="add-to-cart" [class.in-cart]="cartItems.includes('Caesar Salad')" fill="outline" size="large">
+          {{ cartItems.includes('Caesar Salad') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+        <hr>
+<!--2-->    
+        <ion-item class="custom-item"><ion-img src="../../assets/icon/Rosette Lettuces.jfif"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Rosette Lettuces</h2>
+            <p>citrus lemon, petit vegetables</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite12()" aria-label="Favorite" [class.favorite]="isFavorite12">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Rosette Lettuces')" class="add-to-cart" [class.in-cart]="cartItems.includes('Rosette Lettuces')" fill="outline" size="large">
+          {{ cartItems.includes('Rosette Lettuces') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--3-->    
+        <ion-item class="custom-item"><ion-img src="../../assets/icon/Pomegranate vinaigrette.jfif" style="width: 100%;"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Pomegranate vinaigrette </h2>
+          </ion-label>
+          <ion-button (click)="toggleFavorite13()" aria-label="Favorite" [class.favorite]="isFavorite13">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Pomegranate vinaigrette ')" class="add-to-cart" [class.in-cart]="cartItems.includes('Pomegranate vinaigrette ')" fill="outline" size="large">
+          {{ cartItems.includes('Pomegranate vinaigrette ') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--4-->    
+    <ion-item class="custom-item"><ion-img src="../../assets/icon/Classic San Leonardo Wedge.jpg"></ion-img></ion-item>
+    <ion-item class="custom-list-item">
+      <ion-label class="ion-text-wrap">
+        <h2>Classic San Leonardo Wedge</h2>
+        <p>pancetta, tomato, red onions</p>
+      </ion-label>
+      <ion-button (click)="toggleFavorite14()" aria-label="Favorite" [class.favorite]="isFavorite14">
+        <ion-icon name="heart" aria-hidden="true"></ion-icon>
+      </ion-button>
+    </ion-item>
+    <ion-button (click)="addToCart('Classic San Leonardo Wedge')" class="add-to-cart" [class.in-cart]="cartItems.includes('Classic San Leonardo Wedge')" fill="outline" size="large">
+      {{ cartItems.includes('Classic San Leonardo Wedge') ? 'Remove from Cart' : 'Add this to Cart' }}
+      <ion-icon slot="end" name="cart-outline"></ion-icon>
+    </ion-button>
+<hr> 
+<!--5-->    
+    <ion-item class="custom-item"><ion-img src="../../assets/icon/Burrata Salad.jpg"></ion-img></ion-item>
+    <ion-item class="custom-list-item">
+      <ion-label class="ion-text-wrap">
+        <h2>Burrata Salad</h2>
+        <p>root vegetables, pickled mustard</p>
+      </ion-label>
+      <ion-button (click)="toggleFavorite15()" aria-label="Favorite" [class.favorite]="isFavorite15">
+        <ion-icon name="heart" aria-hidden="true"></ion-icon>
+      </ion-button>
+    </ion-item>
+    <ion-button (click)="addToCart('Burrata Salad')" class="add-to-cart" [class.in-cart]="cartItems.includes('Burrata Salad')" fill="outline" size="large">
+      {{ cartItems.includes('Burrata Salad') ? 'Remove from Cart' : 'Add this to Cart' }}
+      <ion-icon slot="end" name="cart-outline"></ion-icon>
+    </ion-button>
+<hr>   
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

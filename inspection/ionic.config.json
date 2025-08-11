@@ -1,0 +1,7 @@
+{
+  "name": "inspection",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

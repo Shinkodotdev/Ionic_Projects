@@ -1,0 +1,51 @@
+.image-container {
+  position: relative;
+}
+.background-content {
+  width: 100%;
+  height: 100vh;
+}
+.overlay-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff; /* Adjust text color */
+}
+.animation-container {
+  text-align: center;
+}
+.initial-text-1,
+.initial-text-2,
+.initial-text-3 {
+  color: yellow;
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: bolder;
+  font-family: 'YourFont', sans-serif; /* Replace 'YourFont' with the desired font */
+  animation: floatAnimation 2s ease-in-out; /* Adjust animation duration and timing function as needed */
+
+  /* Add text shadow for highlight effect */
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+@keyframes floatAnimation {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); /* Adjust the floating height */
+  }
+}
+.custom-button {
+  font-size: 18px;
+  color: #fff;
+  border: 2px solid yellow; /* Add yellow border */
+  font-weight: bold; /* Make the text bolder */
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.7); /* Add white highlight effect */
+}
+
+.custom-button:hover {
+  background-color: yellow; /* Change background color on hover */
+}
+

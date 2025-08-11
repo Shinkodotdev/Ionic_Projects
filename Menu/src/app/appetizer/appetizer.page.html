@@ -1,0 +1,221 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="ion-text-wrap">
+      Appetizer
+      <ion-button fill="clear" class="cart" size="large">
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Appetizer</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!--1-->
+  <ion-card class="ion-padding">
+    <ion-card-title>
+      Appetizer
+    </ion-card-title>
+    <ion-button (click)="seeMore1()" class="see" fill="clear" size="small">See less</ion-button>
+    <ion-card-content>
+      <ion-list lines="inset">
+        <ion-item>
+          <ion-img src="../../assets/icon/Cabiao Oysters.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Cabiao Oysters</h2>
+            <p>half dozen, mignonette and cocktail sauce</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite()" aria-label="Favorite" [class.favorite]="isFavorite">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Cabiao Oysters')" class="add-to-cart" [class.in-cart]="cartItems.includes('Cabiao Oysters')" fill="outline" size="large">
+          {{ cartItems.includes('Cabiao Oysters') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--2-->    
+        <ion-item class="custom-item"><ion-img src="../../assets/icon/Gapan Shrimp Cocktail.jpg"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Gapan Shrimp Cocktail</h2>
+            <p>fennel grapefruits salad, cocktail with cognac sauce</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite1()" aria-label="Favorite" [class.favorite]="isFavorite1">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Gapan Shrimp Cocktail')" class="add-to-cart" [class.in-cart]="cartItems.includes('Gapan Shrimp Cocktail')" fill="outline" size="large">
+          {{ cartItems.includes('Gapan Shrimp Cocktail') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--3-->
+        <ion-item>
+          <ion-img src="../../assets/icon/San Isidro Smoked Salmon with matching quail egg, Tinapa.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>San Isidro Smoked Salmon with matching quail egg, Tinapa</h2>
+            <p>lemon crème fraîche, radishes, caper berries</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite2()" aria-label="Favorite" [class.favorite]="isFavorite2">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('San Isidro Smoked Salmon with matching quail egg, Tinapa')" class="add-to-cart" [class.in-cart]="cartItems.includes('San Isidro Smoked Salmon with matching quail egg, Tinapa')" fill="outline" size="large">
+          {{ cartItems.includes('San Isidro Smoked Salmon with matching quail egg, Tinapa') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--4-->       
+        <ion-item><ion-img src="../../assets/icon/Cabiao Oysters.jpg"></ion-img></ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Salmon caviar de Jaen</h2>
+          </ion-label>
+          <ion-button (click)="toggleFavorite3()" aria-label="Favorite" [class.favorite]="isFavorite3">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Salmon caviar de Jaen')" class="add-to-cart" [class.in-cart]="cartItems.includes('Salmon caviar de Jaen')" fill="outline" size="large">
+          {{ cartItems.includes('Salmon caviar de Jaen') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>    
+<!--5-->
+        <ion-item>
+          <ion-img src="../../assets/icon/Gabaldon Sea Scallops with pork belly, parsnip purée, tempura onions.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Gabaldon Sea Scallops with pork belly</h2>
+            <p>parsnip purée, tempura onions</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite4()" aria-label="Favorite" [class.favorite]="isFavorite4">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Gabaldon Sea Scallops with pork belly')" class="add-to-cart" [class.in-cart]="cartItems.includes('Gabaldon Sea Scallops with pork belly')" fill="outline" size="large">
+          {{ cartItems.includes('Gabaldon Sea Scallops with pork belly') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--6--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Kapitan Pepe Tuna Tartare.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Kapitan Pepe Tuna Tartare</h2>
+            <p>slivered almonds, mint, avocado marble, purée, basil oil </p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite5()" aria-label="Favorite" [class.favorite]="isFavorite5">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Kapitan Pepe Tuna Tartare')" class="add-to-cart" [class.in-cart]="cartItems.includes('Kapitan Pepe Tuna Tartare')" fill="outline" size="large">
+          {{ cartItems.includes('Kapitan Pepe Tuna Tartare') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--7--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Sumacab de Foie Gras.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Sumacab de Foie Gras</h2>
+            <p>celery root and pear purée, compressed pears port</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite6()" aria-label="Favorite" [class.favorite]="isFavorite6">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Sumacab de Foie Gras')" class="add-to-cart" [class.in-cart]="cartItems.includes('Sumacab de Foie Gras')" fill="outline" size="large">
+          {{ cartItems.includes('Sumacab de Foie Gras') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--8--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Aduas Reduction torn cardamom brioche.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Aduas Reduction torn cardamom brioche</h2>
+          </ion-label>
+          <ion-button (click)="toggleFavorite7()" aria-label="Favorite" [class.favorite]="isFavorite7">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Aduas Reduction torn cardamom brioche')" class="add-to-cart" [class.in-cart]="cartItems.includes('Aduas Reduction torn cardamom brioche')" fill="outline" size="large">
+          {{ cartItems.includes('Aduas Reduction torn cardamom brioche') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--9--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Beef Carpaccio.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2> Beef Carpaccio</h2>
+            <p>smoked carrot, caviar, crispy shallots Soups </p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite8()" aria-label="Favorite" [class.favorite]="isFavorite8">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Beef Carpaccio')" class="add-to-cart" [class.in-cart]="cartItems.includes('Beef Carpaccio')" fill="outline" size="large">
+          {{ cartItems.includes('Beef Carpaccio') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--10--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Chanterelle de Sta Rosa Porcini Bisque.webp"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Chanterelle de Sta Rosa Porcini Bisque</h2>
+            <p>herbes de provence crème</p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite9()" aria-label="Favorite" [class.favorite]="isFavorite9">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Chanterelle de Sta Rosa Porcini Bisque')" class="add-to-cart" [class.in-cart]="cartItems.includes('Chanterelle de Sta Rosa Porcini Bisque')" fill="outline" size="large">
+          {{ cartItems.includes('Chanterelle de Sta Rosa Porcini Bisque') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>
+<!--11--> 
+      <ion-item class="custom-item">
+          <ion-img src="../../assets/icon/Tabuating Lobster Bisque.jpg"></ion-img>
+        </ion-item>
+        <ion-item class="custom-list-item">
+          <ion-label class="ion-text-wrap">
+            <h2>Tabuating Lobster Bisque</h2>
+            <p>- lemon crème fraîche </p>
+          </ion-label>
+          <ion-button (click)="toggleFavorite10()" aria-label="Favorite" [class.favorite]="isFavorite10">
+            <ion-icon name="heart" aria-hidden="true"></ion-icon>
+          </ion-button>
+        </ion-item>
+        <ion-button (click)="addToCart('Tabuating Lobster Bisque')" class="add-to-cart" [class.in-cart]="cartItems.includes('Tabuating Lobster Bisque')" fill="outline" size="large">
+          {{ cartItems.includes('Tabuating Lobster Bisque') ? 'Remove from Cart' : 'Add this to Cart' }}
+          <ion-icon slot="end" name="cart-outline"></ion-icon>
+        </ion-button>
+    <hr>                                                   
+    </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

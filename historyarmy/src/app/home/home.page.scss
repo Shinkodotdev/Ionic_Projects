@@ -1,0 +1,79 @@
+
+/* Add a minimum height to ion-card-content */
+.war{
+  min-height: 100%;
+  padding: 10px;
+}
+#container {
+  text-align: center;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+/*header title and logo*/
+.logo img{
+  height: 40px;
+  width: 40px;
+  margin-right: 10px;
+}
+.headerTitle {
+  display: inline-block; 
+  position: absolute;/* Make the title inline with the logo */
+  font-size: 16px;
+  margin-top: 16px;
+}
+.oneheaderTitle{
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+
+
+
+.image-containerarmy {
+  position: relative;
+  display: inline-block; /* Ensure the container takes the size of the image */
+}
+
+#armyimg {
+  max-width: 100%;
+  height: auto;
+  opacity: 1;
+}
+
+.text-overlayarmy {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left: 30%; /* Center horizontally */
+  transform: translate(-15%, -50%); /* Center both horizontally and vertically */
+  color: white; /* Text color */
+  background-color: rgba(0, 0, 0, 0.0); /* Background color with transparency */
+  padding: 0px 0px;
+  font-size: 28px; /* Adjust text size as needed */
+  z-index: 1; /* Place the text above the image */
+  font-weight: bold;
+  text-align: center;
+}
+

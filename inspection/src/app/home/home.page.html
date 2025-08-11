@@ -1,0 +1,421 @@
+<ion-content [fullscreen]="true" color="dark">
+  <ion-card color="dark">
+    <ion-card-header>
+      <ion-card-title class="title-font">REPUBLIC OF THE MAHARLIKA 
+        DEPARTMENT OF TRANSPORTATION 
+        LAND AIR TRANSPORTATION OFFICE 
+        Daang Binuksan, Cabanatuan City 
+        INSPECTION REPORT</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list style="background-color: rgb(36, 35, 35);">
+        <ion-item color="dark">
+          <ion-input class="custom-label-name" labelPlacement="floating" label="NAME OF DRIVING SCHOOL/TRAINING CENTER:" placeholder="ex. 817 Driving School"></ion-input>
+        </ion-item>
+        <ion-item color="dark">
+          <ion-input class="custom-label-name" labelPlacement="floating" label="ADDRESS:" placeholder="ex. Cabanatuan City, Nueva Ecija"></ion-input>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-content>
+      <h3>CLASSROOM AREA:</h3>
+      <ion-list>
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedA" (change)="toggleCheck('A')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">A. Must not be less than twenty-four (24) square meters </ion-label>
+        </ion-item>
+        
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedB" (change)="toggleCheck('B')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">B. Fully airconditioned or well-ventilated classroom </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedC" (change)="toggleCheck('C')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">C. restructured set of traffic symbols, indications and street markings, 
+            exhibition and Acoustic-photographic materials. </ion-label>
+        </ion-item>
+        
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedD" (change)="toggleCheck('D')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">D. Closed circuit television (CCTV) system with built-in date and time 
+            recording features </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedE" (change)="toggleCheck('E')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">E. Chair with an armrest, seat measuring not less than 0.5x0.5 meter </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedF" (change)="toggleCheck('F')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">F. Parts assemblies, or automotive components that are aids in 
+            teaching “Troubleshooting” </ion-label>
+        </ion-item>
+
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-content>
+      <h3>LIBRARY FACILITIES:</h3>
+
+    <ion-list>
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedA1" (change)="toggleCheck('A1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">A. Republic Act (R.A.) No. 4136, as amended and R.A. No. 10930  </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedB1" (change)="toggleCheck('B1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">B. Letters of Instructions, Administrative Orders/ Memorandum 
+          Circulars of the DOTr, LATO, LTFRB, and city/municipal ordinance 
+          comparative to land carriage and traffic flow instructions and guidelines   </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedC1" (change)="toggleCheck('C1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">C. Filipino Driver’s Manual, defensive driving manual, and automotive 
+          mechanics manual to be provided to student-drivers   </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedD1" (change)="toggleCheck('D1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap"> D. R.A. 8712 - Maharlikan Clean Air Act of 1994 
+        </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedE1" (change)="toggleCheck('E1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">E. R.A. 8751 - Seat Belts Use Act of 1999  </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedF1" (change)="toggleCheck('F1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">F. R.A. 8721 - An Act Daunting a Motor Vehicle Operator’s Control on 
+          Entire Types of Motor Vehicles and for Extra Purposes 
+            </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedG1" (change)="toggleCheck('G1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">G. R.A. 10046- Motorcycle attire Helmet Act of 2009 
+        </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedH1" (change)="toggleCheck('H1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">H. R.A. 10578- Anti Drug user and Drunk Driving Act of 2013  </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedI1" (change)="toggleCheck('I1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">I. R.A. 10687 - Children’s Safety on Motorcycle Act of 2015  </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedJ1" (change)="toggleCheck('J1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">J. R.A. 10934 - Anti-Distracted Driving Act  </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedK1" (change)="toggleCheck('K1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap"> K. R.A. 10976 - Road Speed Limiter Act of 2016         </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedL1" (change)="toggleCheck('L1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">L. R.A. 112233 - Youngster Safety in Motor Vehicle’s Act   </ion-label>
+      </ion-item>
+
+      <ion-item>
+        <div class="checkbox-wrapper-31">
+          <input type="checkbox" [(ngModel)]="isCheckedM1" (change)="toggleCheck('M1')"/>
+          <svg viewBox="0 0 35.6 35.6">
+            <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+            <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+            <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+          </svg>
+        </div>
+        <ion-label class="ion-text-wrap">M. R.A. 11287 - Motorbike Crime Deterrence Act  </ion-label>
+      </ion-item>
+    </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-content>
+      <h3>MANEUVERING SITE:</h3>
+      <ion-list>
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedA2" (change)="toggleCheck('A2')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap">A. At least fourteen (14) meters in length and in width           </ion-label>
+        </ion-item>
+        <ion-item>
+          <div class="checkbox-wrapper-31">
+            <input type="checkbox" [(ngModel)]="isCheckedB2" (change)="toggleCheck('B2')"/>
+            <svg viewBox="0 0 35.6 35.6">
+              <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+              <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+              <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+            </svg>
+          </div>
+          <ion-label class="ion-text-wrap"> B. In situation the selected steering site is public possessions, it must 
+            have a printed document from the local administration unit concerned 
+              </ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    
+    <ion-card-content>
+      <h3>MOTOR VEHICLES:</h3>
+      
+      <ion-list>
+        <ion-item>
+          <h4>*For Vehicle Category B, B1, B2</h4>
+        </ion-item>
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedA3" (change)="toggleCheck('A3')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap">A. At least two (2) light 4-wheeled motor vehicles (with manual and 
+              automatic transmissions) </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedB3" (change)="toggleCheck('B3')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap">  B. Equipped with front and rear-view dashboard recording camera </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedC3" (change)="toggleCheck('C3')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap"> C. Altered to include a detached brake device for the mentor</ion-label>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedD3" (change)="toggleCheck('D3')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap"> D. Markings “CAUTION – STUDENT-DRIVER” in white capital letters at 
+              least eight (8) inches in height with red background, and readable from 
+              the back of the motor vehicle               
+                </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <h4>*For Motorcycle</h4>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedA4" (change)="toggleCheck('A4')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap">  A. At least two (2) motorcycles (manual and automatic)             </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedB4" (change)="toggleCheck('B4')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap">  B. Helmet and safety gears</ion-label>
+          </ion-item>
+
+          <ion-item>
+            <div class="checkbox-wrapper-31">
+              <input type="checkbox" [(ngModel)]="isCheckedC4" (change)="toggleCheck('C4')"/>
+              <svg viewBox="0 0 35.6 35.6">
+                <circle class="background" cx="17.8" cy="17.8" r="17.8"></circle>
+                <circle class="stroke" cx="17.8" cy="17.8" r="14.37"></circle>
+                <polyline class="check" points="11.78 18.12 15.55 22.23 25.17 12.87"></polyline>
+              </svg>
+            </div>
+            <ion-label class="ion-text-wrap">  C. “CAUTION – STUDENT-DRIVER” imprinted in the vest </ion-label>
+          </ion-item>
+      </ion-list>
+
+      <ion-item>
+        <ion-label position="floating">Remarks:</ion-label>
+        <ion-input [(ngModel)]="remarks" placeholder="Enter remarks"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="floating">Inspector's Name:</ion-label>
+        <ion-input [(ngModel)]="inspectorName" placeholder="Enter name"></ion-input>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

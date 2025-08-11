@@ -1,0 +1,7 @@
+{
+  "name": "jimps",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

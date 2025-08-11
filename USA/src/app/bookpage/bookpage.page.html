@@ -1,0 +1,52 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mainpage"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-buttons slot="start">
+        <ion-back-button defaultHref="/mainpage"></ion-back-button>
+      </ion-buttons>
+
+    </ion-toolbar>
+  </ion-header>
+
+  <img alt="Silhouette of mountains" src="../../assets/logo.png" />
+
+  <ion-card>
+
+    <form >
+      <ion-item>
+        <ion-label position="floating">Name</ion-label>
+        <ion-input type="text"  name="name" required></ion-input>
+      </ion-item>
+  
+      <ion-item>
+        <ion-label position="stacked">Destination</ion-label>
+        <ion-select placeholder="Select Destination">
+          <ion-select-option value="New York">New York</ion-select-option>
+          <ion-select-option value="Los Angeles">Los Angeles</ion-select-option>
+          <ion-select-option value="Grand Canyon">Grand Canyon</ion-select-option>
+          <!-- Add more tourist spots as needed -->
+        </ion-select>
+      </ion-item>
+  
+      <ion-item>
+        <ion-label position="stacked">Date</ion-label>
+        <ion-input type="date" labelPlacement="fixed"  name="date" required></ion-input>
+      </ion-item>
+  
+      <ion-item>
+        <ion-label position="floating">Number of Guests</ion-label>
+        <ion-input type="number"  name="numberOfGuests" required></ion-input>
+      </ion-item>
+  
+      <ion-button expand="full" type="submit">Submit</ion-button>
+    </form>
+  </ion-card>
+</ion-content>

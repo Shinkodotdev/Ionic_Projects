@@ -1,0 +1,127 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title style="font-size: 16px; text-align: center;">BOSS SCHUMACHER’S <br>CABANATUAN LUXURY CAR SALES</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<!-- nextpage.page.html -->
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  
+  <ion-card>
+    <ion-card-title>
+      {{ selectedModel }}
+    </ion-card-title>
+    <ion-card-content>
+      <img [src]="getModelImagePath()" alt="Car Image" style="max-width: 100%;">
+    </ion-card-content>
+  </ion-card>
+  <ion-select placeholder="Choose a Model" [(ngModel)]="selectedModel" style="margin-left: 100px; padding-bottom: 40px;">
+    <ion-select-option value="Range Rover Runner">Range Rover Runner</ion-select-option>
+    <ion-select-option value="Range Rover Sport">Range Rover Sport</ion-select-option>
+    <ion-select-option value="New Discovery Sport">New Discovery Sport</ion-select-option>
+  </ion-select>
+
+
+
+  <ion-list class="color-list">
+    <ion-list-header class="color-list-header">
+      <ion-label>Select Color</ion-label>
+    </ion-list-header>
+    <ion-radio-group (ionChange)="selectColor()" [(ngModel)]="selectedColor" class="color-radio-group">
+      <ion-item *ngFor="let color of colorOptions" class="color-item">
+        <ion-avatar slot="start" class="color-avatar" style="--background: {{ color }}"></ion-avatar>
+        <ion-label class="color-label">{{ color }}</ion-label>
+        <ion-radio [value]="color"></ion-radio>
+      </ion-item>
+    </ion-radio-group>
+  </ion-list>
+  
+  
+  
+  
+
+  <ion-list>
+    <ion-item>
+      <ion-label>Select Engine</ion-label>
+      <ion-select [(ngModel)]="selectedEngine" placeholder="Select Engine">
+        <ion-select-option value="D200 AWD AUTOMATIC">D200 AWD AUTOMATIC</ion-select-option>
+        <ion-select-option value="D240 AWD AUTOMATIC">D240 AWD AUTOMATIC</ion-select-option>
+        <ion-select-option value="P300 AWD AUTOMATIC">P300 AWD AUTOMATIC</ion-select-option>
+        <ion-select-option value="P400 AWD AUTOMATIC">P400 AWD AUTOMATIC</ion-select-option>
+      </ion-select>
+    </ion-item>
+  </ion-list>
+  
+  
+
+  <ion-list>
+    <ion-item>
+      <ion-label>Select Wheel Type</ion-label>
+      <ion-select [(ngModel)]="selectedWheel" placeholder="Select Wheel Type">
+        <ion-select-option value="22-inch-sparkle-silver">22" Style 5098, 5 spoke, Gloss Sparkle Silver</ion-select-option>
+        <ion-select-option value="22-inch-gloss-black">22" Style 5098, 5 spoke, Gloss Black</ion-select-option>
+        <ion-select-option value="20-inch-dark-grey">20" Style 5095, 5 split-spoke, Gloss Dark Grey with contrast Diamond finish</ion-select-option>
+        <ion-select-option value="20-inch-satin-dark-grey">20" Style 5098, 5 spoke, Satin Dark Grey</ion-select-option>
+        <ion-select-option value="20-inch-gloss-black">20" Style 6011, 6 spoke, Gloss Black</ion-select-option>
+        <ion-select-option value="20-inch-sparkle-silver">20" Style 5094, 5 spoke, Gloss Sparkle Silver</ion-select-option>
+        <ion-select-option value="19-inch-full-size-spare">19" full-size spare wheel</ion-select-option>
+        <ion-select-option value="19-inch-sparkle-silver">19" Style 6010, 6 spoke, Gloss Sparkle Silver</ion-select-option>
+        <ion-select-option value="19-inch-gloss-sparkle-silver">19" Style 6010, 6 spoke, Gloss Sparkle Silver</ion-select-option>
+        <ion-select-option value="18-inch-gloss-white">18" Style 5093, Gloss White, Steel</ion-select-option>
+      </ion-select>
+    </ion-item>
+  </ion-list>
+  
+  
+
+  <ion-list>
+    <ion-list-header>
+      <ion-label>Select Accessory Packs</ion-label>
+    </ion-list-header>
+  
+    <ion-item>
+      <ion-label>Front Classic Mudflaps</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.frontMudflaps"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Rear Classic Mudflaps</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.rearMudflaps"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Matte Black Bonnet Decal</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.matteBlackBonnetDecal"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Spare Wheel Cover</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.spareWheelCover"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Wheel Arch Protection</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.wheelArchProtection"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Raised Air Intake</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.raisedAirIntake"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Expedition Roof Rack</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.expeditionRoofRack"></ion-checkbox>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label>Exterior Side-Mounted Gear Carrier</ion-label>
+      <ion-checkbox [(ngModel)]="selectedAccessories.exteriorGearCarrier"></ion-checkbox>
+    </ion-item>
+  </ion-list>
+  
+  
+  
+
+</ion-content>

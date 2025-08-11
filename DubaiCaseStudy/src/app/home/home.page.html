@@ -1,0 +1,18 @@
+<ion-content [fullscreen]="true">
+  <div class="image-container">
+    <img [src]="backgroundImageSource" class="background-content">
+  
+    <!-- Initially show the text -->
+    <div class="overlay-container">
+      <p class="initial-text-1" *ngIf="showlabel1" >WELCOME</p>
+      <p class="initial-text-2" *ngIf="showlabel2">TO</p>
+      <p class="initial-text-3" *ngIf="showlabel3">DUBAI</p>  
+      
+      <!-- After 5 seconds, show the button -->
+      <ion-button class="custom-button" *ngIf="showButton" (click)="navigateToNextPage()" fill="outline" color="#fff">
+        Get Started
+        <ion-icon name="arrow-forward-outline"></ion-icon>
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

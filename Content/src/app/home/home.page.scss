@@ -1,0 +1,50 @@
+.poem-card {
+  margin-bottom: 30px;
+  animation: fadeInAnimation ease 2s; /* Apply fade-in animation */
+
+  ion-card {
+    --background: #d55f5f; /* Card background color */
+    --ion-color-base: #333; /* Base text color */
+
+    ion-card-header {
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: var(--ion-color-primary); /* Header text color */
+    }
+
+    ion-card-content {
+      font-size: 16px;
+      line-height: 1.6;
+      text-align: justify;
+      overflow-wrap: break-word;
+      color: var(--ion-color-base); /* Content text color */
+    }
+    &:hover {
+      background-color: #891c1c;
+      transition: background-color 0.3s ease-in-out;
+    }
+
+    /* Border effect */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease-in-out;
+
+    &:hover {
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+// Animation definition
+@keyframes fadeInAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

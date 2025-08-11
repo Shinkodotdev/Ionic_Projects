@@ -1,0 +1,54 @@
+.background-card {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    text-align: center;
+}
+
+.input-card-title {
+    margin: 10px 0;
+    text-align: center;
+    font-size: 18px;
+}
+
+.custom-item {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-label {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.custom-input {
+    border: 1px solid #fdfdfd;
+    border-radius: 0;
+    padding: 8px;
+    font-size: 14px;
+}
+
+ion-label.floating-label {
+    font-size: 1.5rem;
+}
+
+ion-input.custom-input:focus {
+    border-color: #ffffff;
+}
+
+ion-loading.custom-loading {
+    --background: #e3edff;
+    --spinner-color: #1c6dff;
+    color: #1c6bff;
+}
+
+.insu-card {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    margin: 10px 0; 
+    text-align: center;
+}

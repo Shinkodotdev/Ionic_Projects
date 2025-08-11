@@ -1,0 +1,95 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      Personal Information
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-item>
+    <ion-label position="floating">Last Name</ion-label>
+    <ion-input type="text" [(ngModel)]="lastName"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">First Name</ion-label>
+    <ion-input type="text" [(ngModel)]="firstName"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Middle Name</ion-label>
+    <ion-input type="text" [(ngModel)]="middleName"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Middle Initial</ion-label>
+    <ion-input type="text" [(ngModel)]="middleInitial"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Address</ion-label>
+    <ion-input type="text" [(ngModel)]="address"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Telephone Number</ion-label>
+    <ion-input type="tel" [(ngModel)]="telephoneNumber"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Age</ion-label>
+    <ion-input type="number" [(ngModel)]="age"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Civil Status</ion-label>
+    <ion-input type="text" [(ngModel)]="civilStatus"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Email Address</ion-label>
+    <ion-input type="email" [(ngModel)]="emailAddress"></ion-input>
+  </ion-item>
+
+  <ion-button expand="block" (click)="showInfo()">Show my info</ion-button>
+  <ion-button expand="block" (click)="clearAll()">Clear all</ion-button>
+
+  <ion-list *ngIf="showPersonalInfo">
+    <ion-item>
+      <ion-label>Last Name: {{ lastName }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>First Name: {{ firstName }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Middle Name: {{ middleName }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Middle Initial: {{ middleInitial }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Address: {{ address }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Telephone Number: {{ telephoneNumber }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Age: {{ age }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Civil Status: {{ civilStatus }}</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Email Address: {{ emailAddress }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

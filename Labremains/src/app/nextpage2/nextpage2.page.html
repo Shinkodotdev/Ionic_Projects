@@ -1,0 +1,107 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>STA.ROSA Electronics</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title style="text-align: center;">SMART APPLIANCE CONTROL APP</ion-card-title>
+    </ion-card-header>
+    <ion-card-content style="text-align: center;">
+      #5 Brgy Rajal Sta Rosa Nueva Ecija <br>
+      Phone: 9405566 / 947809871 <br>
+      StaRosaElectro&#64;yahoo.com
+    </ion-card-content>
+    </ion-card>
+  <ion-range
+      min="0"
+      max="25"
+      [(ngModel)]="temperature"
+      pin="true"
+      snaps="true"
+      step="1"
+      color="primary"
+    >
+    <ion-label slot="start">0°C</ion-label>
+    <ion-label slot="end">25°C</ion-label>
+  </ion-range>
+
+    <ion-item>
+      <ion-label>Cold Room Temperature: {{ temperature }}°C</ion-label>
+    </ion-item>
+
+  <ion-range
+    min="0"
+    max="100"
+    [(ngModel)]="temperature1"
+    pin="true"
+    snaps="true"
+    step="1"
+    color="secondary"
+  >
+    <ion-label slot="start">0°C</ion-label>
+    <ion-label slot="end">100°C</ion-label>
+  </ion-range>
+  <ion-item>
+    <ion-label>Shower Temperature: {{ temperature1 }}°C</ion-label>
+  </ion-item>
+  <!-- Refrigerator Freezer Temperature -->
+  <ion-range
+  min="0"
+  max="20"
+  [(ngModel)]="temperature2"
+  pin="true"
+  snaps="true"
+  step="1"
+  color="warning"
+  >
+    <ion-label slot="start">0°C</ion-label>
+    <ion-label slot="end">20°C</ion-label>
+  </ion-range>
+
+  <ion-item>
+    <ion-label>Refrigerator Freezer Temperature: {{ temperature2 }}°C</ion-label>
+  </ion-item>
+
+  <!-- Oven Heat Temperature -->
+  <ion-range
+  min="0"
+  max="200"
+  [(ngModel)]="temperature3"
+  pin="true"
+  snaps="true"
+  step="1"
+  color="danger"
+  >
+    <ion-label slot="start">0°C</ion-label>
+    <ion-label slot="end">200°C</ion-label>
+  </ion-range>
+
+  <ion-item>
+    <ion-label>Oven Heat Temperature: {{ temperature3 }}°C</ion-label>
+  </ion-item>
+
+  <!-- Surround Sound Noise Level -->
+  <ion-range
+  min="0"
+  max="225"
+  [(ngModel)]="temperature4"
+  pin="true"
+  snaps="true"
+  step="1"
+  color="success"
+  >
+    <ion-label slot="start">1 dB</ion-label>
+    <ion-label slot="end">225 dB</ion-label>
+  </ion-range>
+
+  <ion-item>
+    <ion-label>Surround Sound Noise Level: {{ temperature4 }} dB</ion-label>
+  </ion-item>
+
+  <div class="separator"></div>
+</ion-content>
+

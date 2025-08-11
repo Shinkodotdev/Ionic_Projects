@@ -1,0 +1,7 @@
+{
+  "name": "NDCC",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
